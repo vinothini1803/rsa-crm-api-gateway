@@ -201,7 +201,7 @@ export namespace SecureFileServe {
     try {
       const buffer = Buffer.alloc(16);
       const fd = fs.openSync(filepath, "r");
-      fs.readSync(fd, buffer, 0, 16, 0);
+      fs.readSync(fd,  new Uint8Array(buffer), 0, 16, 0);
       fs.closeSync(fd);
 
       const hex = buffer.toString("hex").toUpperCase();
@@ -478,7 +478,7 @@ async function getFileSignature(filepath: string): Promise<string> {
   try {
     const buffer = Buffer.alloc(16);
     const fd = fs.openSync(filepath, "r");
-    fs.readSync(fd, buffer, 0, 16, 0);
+    fs.readSync(fd,  new Uint8Array(buffer), 0, 16, 0);
     fs.closeSync(fd);
     return buffer.toString("hex").toUpperCase();
   } catch (error) {

@@ -63,7 +63,7 @@ router.post("/reportExport", authMiddleware, async (req: any, res: any) => {
         `${response.data.data.excelName}-${dateFormatted}.xlsx`
       );
 
-      await fs.promises.writeFile(filePath, buffer);
+      await fs.promises.writeFile(filePath, new Uint8Array(buffer));
       res.status(200).json({
         success: response.data.success,
         message: response.data.message,
@@ -145,7 +145,7 @@ router.post(
           `mobile-app-usage-report-${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({

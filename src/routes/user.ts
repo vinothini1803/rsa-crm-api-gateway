@@ -785,7 +785,7 @@ router.post(
             `user_error_data_${dateFormatted}.xlsx`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           return filePath;
         };
@@ -878,7 +878,7 @@ router.post("/userExportMaster", authMiddleware, async (req: any, res: any) => {
         `user_data_${dateFormatted}.${response.data.format}`
       );
 
-      await fs.promises.writeFile(filePath, buffer);
+      await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
       //In here you getting error report link also (If Error in Excel)
       res.status(200).json({
@@ -1374,7 +1374,7 @@ router.post(
             dir,
             `userSkill_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -1445,7 +1445,7 @@ router.post("/userSkillExport", authMiddleware, async (req: any, res: any) => {
           dir,
           `user_skill_data_${dateFormatted}.csv`
         );
-        await fs.promises.writeFile(userSkillFilePath, buffer);
+        await fs.promises.writeFile(userSkillFilePath, new Uint8Array(buffer));
 
         res.status(200).json({
           success: response.data.success,
@@ -1459,7 +1459,7 @@ router.post("/userSkillExport", authMiddleware, async (req: any, res: any) => {
           `user_skill_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         res.status(200).json({
           success: response.data.success,
           message: response.data.message,

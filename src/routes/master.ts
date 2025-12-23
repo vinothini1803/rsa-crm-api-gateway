@@ -234,7 +234,7 @@ router.post(
           `vehicle_type_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -281,7 +281,7 @@ router.post(
             dir,
             `vehicle_type_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -493,7 +493,7 @@ router.post(
           `vehicle_make_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -543,7 +543,7 @@ router.post(
             dir,
             `vehicle_make_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -770,7 +770,7 @@ router.post(
           `vehicle_model_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -817,7 +817,7 @@ router.post(
             dir,
             `vehicle_model_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -1152,7 +1152,7 @@ router.post("/clientExport", authMiddleware, async (req: any, res: any) => {
         `client_data_${dateFormatted}.${response.data.format}`
       );
 
-      await fs.promises.writeFile(filePath, buffer);
+      await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
       //In here you getting error report link also (If Error in Excel)
       res.status(200).json({
@@ -1200,7 +1200,7 @@ router.post(
             dir,
             `client_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -1481,7 +1481,7 @@ router.post(
           `subject_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -1528,7 +1528,7 @@ router.post(
             dir,
             `subject_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -1611,7 +1611,7 @@ router.post(
             dir,
             `caseSubjectQuestionnaire_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message ==
@@ -1683,7 +1683,7 @@ router.post(
             dir,
             `caseSubjectQuestionnaire_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(caseSubjectQuestionnaireFilePath, buffer);
+          await fs.promises.writeFile(caseSubjectQuestionnaireFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -1697,7 +1697,7 @@ router.post(
             `caseSubjectQuestionnaire_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -1997,7 +1997,7 @@ router.post(
           `service_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -2044,7 +2044,7 @@ router.post(
             dir,
             `service_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -2067,7 +2067,7 @@ router.post(
           dir,
           `service_error_data_${dateFormatted}.xlsx`
         );
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         return res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -2265,7 +2265,7 @@ router.post(
           `sub_service_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -2312,7 +2312,7 @@ router.post(
             dir,
             `sub_service_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -2579,7 +2579,7 @@ router.post(
           `_state_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -2626,7 +2626,7 @@ router.post(
             dir,
             `state_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -2889,7 +2889,7 @@ router.post("/cityExportMaster", authMiddleware, async (req: any, res: any) => {
         `_city_${dateFormatted}.${response.data.format}`
       );
 
-      await fs.promises.writeFile(filePath, buffer);
+      await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
       //In here you getting error report link also (If Error in Excel)
       res.status(200).json({
@@ -2935,7 +2935,7 @@ router.post(
             dir,
             `city_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -3153,7 +3153,7 @@ router.post(
           `region_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -3200,7 +3200,7 @@ router.post(
             dir,
             `region_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -3492,7 +3492,7 @@ router.post(
             dir,
             `asp_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           //In here you getting error report link also (If Error in Excel)
           // return res.status(200).json({
@@ -3567,7 +3567,7 @@ router.post("/aspExportMaster", authMiddleware, async (req: any, res: any) => {
       if (format === "csv") {
         const buffer = Buffer.from(response.data.data.data);
         const aspFilePath = path.join(dir, `asp_data_${dateFormatted}.csv`);
-        await fs.promises.writeFile(aspFilePath, buffer);
+        await fs.promises.writeFile(aspFilePath, new Uint8Array(buffer));
 
         res.status(200).json({
           success: response.data.success,
@@ -3581,7 +3581,7 @@ router.post("/aspExportMaster", authMiddleware, async (req: any, res: any) => {
           `asp_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -3873,7 +3873,7 @@ router.post(
           );
 
           //error fil create;
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           // return res.status(200).json({
           //   success: response.data.success,
           //   message: response.data.message,
@@ -3955,7 +3955,7 @@ router.post(
           `dealer_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -4181,7 +4181,7 @@ router.post(
           `case_status_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -4230,7 +4230,7 @@ router.post(
             dir,
             `case_status_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -4253,7 +4253,7 @@ router.post(
           dir,
           `case_status_error_data_${dateFormatted}.xlsx`
         );
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         return res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -4471,7 +4471,7 @@ router.post(
           `asp_reject_reason_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -4520,7 +4520,7 @@ router.post(
             dir,
             `asp_rej_reason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -5283,7 +5283,7 @@ router.post(
           `_language_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -5332,7 +5332,7 @@ router.post(
             dir,
             `language_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath,new Uint8Array(buffer));
           return filePath;
         };
 
@@ -5542,7 +5542,7 @@ router.post(
           `call_center_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath,new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -5589,7 +5589,7 @@ router.post(
             dir,
             `call_center_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -5914,7 +5914,7 @@ router.post(
           `service_organisatiion_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -5960,7 +5960,7 @@ router.post(
             dir,
             `service_organisation_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           return filePath;
         };
 
@@ -6296,7 +6296,7 @@ router.post(
           `manual_location_reason_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         //In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -6350,7 +6350,7 @@ router.post(
           );
 
           //error fil create;
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           // return res.status(200).json({
           //   success: response.data.success,
           //   message: response.data.message,
@@ -7434,7 +7434,7 @@ router.post(
             dir,
             `aspMechanic_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -7508,7 +7508,7 @@ router.post(
             dir,
             `asp_mechanic_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(aspMechanicFilePath, buffer);
+          await fs.promises.writeFile(aspMechanicFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -7522,7 +7522,7 @@ router.post(
             `asp_mechanic_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -7606,7 +7606,7 @@ router.post(
         attachment.originalname = req.file.originalname;
         attachment.mimetype = req.file.mimetype;
         const buffer = fs.readFileSync(req.file.path);
-        const bufferData = Buffer.from(buffer);
+        const bufferData = Buffer.from(new Uint8Array(buffer));
         const base64Data = bufferData.toString("base64");
         attachment.base64Data = base64Data;
         attachment.crmFilePath = req.file.path;
@@ -8736,7 +8736,7 @@ router.post(
             dir,
             `rosSuccessReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No ROS success reason updated or created"
@@ -8807,7 +8807,7 @@ router.post(
             dir,
             `rosSuccessReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(rosSuccessReasonFilePath, buffer);
+          await fs.promises.writeFile(rosSuccessReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -8821,7 +8821,7 @@ router.post(
             `rosSuccessReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -8996,7 +8996,7 @@ router.post(
             dir,
             `rosFailureReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No ROS failure reason updated or created"
@@ -9066,7 +9066,7 @@ router.post(
             dir,
             `rosFailureReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(rosFailureReasonFilePath, buffer);
+          await fs.promises.writeFile(rosFailureReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -9080,7 +9080,7 @@ router.post(
             `rosFailureReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -9260,7 +9260,7 @@ router.post(
             dir,
             `towSuccessReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No Tow success reason updated or created"
@@ -9331,7 +9331,7 @@ router.post(
             dir,
             `towSuccessReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(towSuccessReasonFilePath, buffer);
+          await fs.promises.writeFile(towSuccessReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -9345,7 +9345,7 @@ router.post(
             `towSuccessReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -9525,7 +9525,7 @@ router.post(
             dir,
             `towFailureReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No Tow failure reason updated or created"
@@ -9596,7 +9596,7 @@ router.post(
             dir,
             `towFailureReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(towFailureReasonFilePath, buffer);
+          await fs.promises.writeFile(towFailureReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -9610,7 +9610,7 @@ router.post(
             `towFailureReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -9817,7 +9817,7 @@ router.post(
             dir,
             `ownPatrolVehicle_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -9891,7 +9891,7 @@ router.post(
             dir,
             `own_patrol_vehicle_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(ownPatrolVehicleFilePath, buffer);
+          await fs.promises.writeFile(ownPatrolVehicleFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -9905,7 +9905,7 @@ router.post(
             `own_patrol_vehicle_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -9953,7 +9953,7 @@ router.post(
             dir,
             `ownPatrolVehicleHelper_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10029,7 +10029,7 @@ router.post(
             dir,
             `own_patrol_vehicle_helper_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(ownPatrolVehicleHelperFilePath, buffer);
+          await fs.promises.writeFile(ownPatrolVehicleHelperFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10043,7 +10043,7 @@ router.post(
             `own_patrol_vehicle_helper_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10091,7 +10091,7 @@ router.post(
             dir,
             `disposition_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10165,7 +10165,7 @@ router.post(
             dir,
             `disposition_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(dispositionFilePath, buffer);
+          await fs.promises.writeFile(dispositionFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10179,7 +10179,7 @@ router.post(
             `disposition_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10227,7 +10227,7 @@ router.post(
             dir,
             `entitlement_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           return res.status(200).json({
             success: response.data.success,
@@ -10287,7 +10287,7 @@ router.post(
             dir,
             `entitlement_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(entitlementFilePath, buffer);
+          await fs.promises.writeFile(entitlementFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10301,7 +10301,7 @@ router.post(
             `entitlement_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10349,7 +10349,7 @@ router.post(
             dir,
             `aspRejectedCcDetailReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10428,7 +10428,7 @@ router.post(
           );
           await fs.promises.writeFile(
             aspRejectedCcDetailReasonFilePath,
-            buffer
+            new Uint8Array(buffer)
           );
 
           res.status(200).json({
@@ -10443,7 +10443,7 @@ router.post(
             `aspRejectedCcDetailReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10491,7 +10491,7 @@ router.post(
             dir,
             `conditionOfVehicle_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10568,7 +10568,7 @@ router.post(
             dir,
             `conditionOfVehicle_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(conditionOfVehicleFilePath, buffer);
+          await fs.promises.writeFile(conditionOfVehicleFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10582,7 +10582,7 @@ router.post(
             `conditionOfVehicle_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10630,7 +10630,7 @@ router.post(
             dir,
             `systemIssueReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10706,7 +10706,7 @@ router.post(
             dir,
             `systemIssueReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(systemIssueReasonFilePath, buffer);
+          await fs.promises.writeFile(systemIssueReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10720,7 +10720,7 @@ router.post(
             `systemIssueReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10768,7 +10768,7 @@ router.post(
             dir,
             `escalationReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10844,7 +10844,7 @@ router.post(
             dir,
             `escalationReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(escalationReasonFilePath, buffer);
+          await fs.promises.writeFile(escalationReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10858,7 +10858,7 @@ router.post(
             `escalationReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -10906,7 +10906,7 @@ router.post(
             dir,
             `nearestCity_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -10980,7 +10980,7 @@ router.post(
             dir,
             `nearestCity_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(nearestCityFilePath, buffer);
+          await fs.promises.writeFile(nearestCityFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -10994,7 +10994,7 @@ router.post(
             `nearestCity_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -11042,7 +11042,7 @@ router.post(
             dir,
             `taluk_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -11110,7 +11110,7 @@ router.post("/taluk/export", authMiddleware, async (req: any, res: any) => {
       if (format === "csv") {
         const buffer = Buffer.from(response.data.data.data);
         const talukFilePath = path.join(dir, `taluk_data_${dateFormatted}.csv`);
-        await fs.promises.writeFile(talukFilePath, buffer);
+        await fs.promises.writeFile(talukFilePath, new Uint8Array(buffer));
 
         res.status(200).json({
           success: response.data.success,
@@ -11124,7 +11124,7 @@ router.post("/taluk/export", authMiddleware, async (req: any, res: any) => {
           `taluk_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -11171,7 +11171,7 @@ router.post(
             dir,
             `district_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -11241,7 +11241,7 @@ router.post("/district/export", authMiddleware, async (req: any, res: any) => {
           dir,
           `district_data_${dateFormatted}.csv`
         );
-        await fs.promises.writeFile(districtFilePath, buffer);
+        await fs.promises.writeFile(districtFilePath, new Uint8Array(buffer));
 
         res.status(200).json({
           success: response.data.success,
@@ -11255,7 +11255,7 @@ router.post("/district/export", authMiddleware, async (req: any, res: any) => {
           `district_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -11302,7 +11302,7 @@ router.post(
             dir,
             `policyPremium_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -11376,7 +11376,7 @@ router.post(
             dir,
             `policyPremium_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(policyPremiumFilePath, buffer);
+          await fs.promises.writeFile(policyPremiumFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -11390,7 +11390,7 @@ router.post(
             `policyPremium_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -11438,7 +11438,7 @@ router.post(
             dir,
             `slaViolateReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -11514,7 +11514,7 @@ router.post(
             dir,
             `slaViolateReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(slaViolateReasonFilePath, buffer);
+          await fs.promises.writeFile(slaViolateReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -11528,7 +11528,7 @@ router.post(
             `slaViolateReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -11576,7 +11576,7 @@ router.post(
             dir,
             `sla_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           return res.status(200).json({
             success: response.data.success,
@@ -11630,7 +11630,7 @@ router.post("/sla/export", authMiddleware, async (req: any, res: any) => {
       if (format === "csv") {
         const buffer = Buffer.from(response.data.data.data);
         const slaFilePath = path.join(dir, `sla_data_${dateFormatted}.csv`);
-        await fs.promises.writeFile(slaFilePath, buffer);
+        await fs.promises.writeFile(slaFilePath, new Uint8Array(buffer));
 
         res.status(200).json({
           success: response.data.success,
@@ -11644,7 +11644,7 @@ router.post("/sla/export", authMiddleware, async (req: any, res: any) => {
           `sla_data_${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         res.status(200).json({
           success: response.data.success,
           message: response.data.message,
@@ -11775,7 +11775,7 @@ router.post(
             dir,
             `aspActivityCancelReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -11852,7 +11852,7 @@ router.post(
             dir,
             `aspActivityCancelReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(aspActivityCancelReasonFilePath, buffer);
+          await fs.promises.writeFile(aspActivityCancelReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -11866,7 +11866,7 @@ router.post(
             `aspActivityCancelReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -11998,7 +11998,7 @@ router.post(
             dir,
             `caseCancelReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -12074,7 +12074,7 @@ router.post(
             dir,
             `caseCancelReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(caseCancelReasonFilePath, buffer);
+          await fs.promises.writeFile(caseCancelReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -12088,7 +12088,7 @@ router.post(
             `caseCancelReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -12136,7 +12136,7 @@ router.post(
             dir,
             `serviceEntitlement_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           // return res.status(200).json({
           //   success: response.data.success,
@@ -12213,7 +12213,7 @@ router.post(
             dir,
             `clientServiceEntitlement_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(clientServiceEntitlementFilePath, buffer);
+          await fs.promises.writeFile(clientServiceEntitlementFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -12227,7 +12227,7 @@ router.post(
             `clientServiceEntitlement_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -12516,7 +12516,7 @@ router.post(
             dir,
             `clientEntitlement_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No client entitlement created or updated"
@@ -12586,7 +12586,7 @@ router.post(
             dir,
             `clientEntitlement_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(clientEntitlementFilePath, buffer);
+          await fs.promises.writeFile(clientEntitlementFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -12600,7 +12600,7 @@ router.post(
             `clientEntitlement_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -12842,7 +12842,7 @@ router.post(
             dir,
             `proposedDelayReason_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (
             response.data.message == "No proposed delay reason created or updated"
@@ -12912,7 +12912,7 @@ router.post(
             dir,
             `proposedDelayReason_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(proposedDelayReasonFilePath, buffer);
+          await fs.promises.writeFile(proposedDelayReasonFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -12926,7 +12926,7 @@ router.post(
             `proposedDelayReason_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,
@@ -13067,7 +13067,7 @@ router.post(
             dir,
             `serviceDescription_error_data_${dateFormatted}.xlsx`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           if (response.data.message == "No service description created or updated") {
             return res.status(200).json({
@@ -13135,7 +13135,7 @@ router.post(
             dir,
             `serviceDescription_data_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(serviceDescriptionFilePath, buffer);
+          await fs.promises.writeFile(serviceDescriptionFilePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -13149,7 +13149,7 @@ router.post(
             `serviceDescription_data_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,

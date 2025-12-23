@@ -50,7 +50,7 @@ class MetadataStripper {
   async stripPdfMetadata(inputPath: string, outputPath: string): Promise<MetadataStripResult> {
     try {
       const existingPdfBytes = await fs.readFile(inputPath);
-      const pdfDoc = await PDFDocument.load(existingPdfBytes, {
+      const pdfDoc = await PDFDocument.load(Uint8Array.from(existingPdfBytes), {
         ignoreEncryption: true // Try to load even if encrypted
       });
 

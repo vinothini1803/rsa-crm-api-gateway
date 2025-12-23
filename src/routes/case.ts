@@ -3481,7 +3481,7 @@ router.post("/checkCaseReport", authMiddleware, async (req: any, res: any) => {
           `master_report_${dateFormatted}.${result.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
         // In here you getting error report link also (If Error in Excel)
         res.status(200).json({
@@ -5564,7 +5564,7 @@ router.post(
           `policy-interested-customer-${dateFormatted}.${response.data.format}`
         );
 
-        await fs.promises.writeFile(filePath, buffer);
+        await fs.promises.writeFile(filePath, new Uint8Array(buffer));
         const oneDayAgo = moment()
           .tz("Asia/Kolkata")
           .subtract(1, "days")
@@ -8613,7 +8613,7 @@ router.post(
             dir,
             `callInitiation_${dateFormatted}.csv`
           );
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
 
           res.status(200).json({
             success: response.data.success,
@@ -8627,7 +8627,7 @@ router.post(
             `callInitiation_${dateFormatted}.${response.data.format}`
           );
 
-          await fs.promises.writeFile(filePath, buffer);
+          await fs.promises.writeFile(filePath, new Uint8Array(buffer));
           res.status(200).json({
             success: response.data.success,
             message: response.data.message,

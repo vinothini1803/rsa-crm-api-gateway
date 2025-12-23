@@ -1,0 +1,20 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  script:
+    - sleep 300 #( Gitlab to github mirror )
+    - hostname
+    - cd /data/var/www/VDMS/API-Gateway
+    - sudo git pull origin main
+    - sudo git checkout origin/main -f
+    - sudo npm install
+    - sudo npm run build
+    - sudo pm2 reload all
+    - ls -la
+  tags:
+    - VDMS
+    - Prod
+  only:
+    - main

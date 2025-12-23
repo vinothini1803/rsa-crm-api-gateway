@@ -1,0 +1,9 @@
+Vehicle Registration Number,Vehicle Type Name,ASP Code,GPS Device Id,Service Organisation Name,Status
+RSAR1001,Light Commercial Vehicle,TNMFT003,TNMF001-1,TEST1,Active
+RSAR1002,Passenger Car Vehicle,TNMFT002,TNMF001-1,TEST2,Active
+RSAR1003,Two Wheeler,TNMFT0011,TNMF001-1,TEST1,Active
+RSAR1004,Commercial Vehicle,TNMFT001,TNMF001-1,TEST2,Active
+RSAR1005,Heavy Commercial Vehicle,TNM12121311-2,TNMF001-1,TEST1,Active
+RSAR1006,Two Wheeler Electric,TNM2,TNMF001-1,TEST2,Active
+RSAR1007,Three Wheeler Commercial Electric,KLF7700,TNMF001-1,TEST1,Active
+RSAR1008,Three Wheeler Commercial Vehicle,RJM449,TNMF001-1,TEST2,Active

@@ -1,0 +1,3 @@
+Name,Code,Role Name,Email,Mobile Number,User Name,Password,Change Password,Call Center Name,Client Names,Address,RM User Names,ZM User Names,Replacement User Name,Level Name,Status
+testAgent2,TA002,National Manager,1XXXX@gmail.com,9000000001,testAgent2,,Yes,,,CHENNAI,,,,,Active
+testAdmin2,TAD002,Super Admin,XXXX@gmail.com,9000000002,testAdmin2,testAdmin2@crm123,,,,CHENNAI,,,,,Inactive

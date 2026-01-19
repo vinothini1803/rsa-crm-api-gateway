@@ -239,7 +239,8 @@
         "getStateBaseCountry": "cities/getStateBaseCountry",
         "cityExport": "cities/cityExport",
         "cityImport": "cities/cityImport",
-        "getByGoogleDetail": "cities/getByGoogleDetail"
+        "getByGoogleDetail": "cities/getByGoogleDetail",
+        "getById":"cities/getById"
       },
       "regions": {
         "getAllRegion": "regions",
@@ -729,6 +730,7 @@
         "raiseCabAssistanceRequest": "activities/raiseCabAssistanceRequest",
         "raiseTowingRequest": "activities/raiseTowingRequest",
         "addService": "case/addService",
+        "sendReminder":"/sendReminder",
         "updateCustodyAspArrivalStatus": "activities/updateCustodyAspArrivalStatus",
         "updateAdditionalCharges": "activities/updateAdditionalCharges",
         "getActivityCharges": "activityCharges",
@@ -897,6 +899,7 @@
         "activityUpdateRefundStatus": "activity/update/refundStatus",
         "activityCheckRefundStatus": "activity/check/refundStatus",
         "updateCaseCancellationInvoice": "updateCaseCancellationInvoice"
+         
       },
       "buddyApp": {
         "mechanicCurrentLocation": "buddyApp/mechanicCurrentLocation"

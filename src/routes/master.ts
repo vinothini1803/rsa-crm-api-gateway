@@ -2813,6 +2813,19 @@ router.post("/city/delete", authMiddleware, async (req: any, res: any) => {
   }
 });
 
+router.post("/city/getById", authMiddleware, async (req: any, res: any) => {
+  try {
+    const data = req.body;
+    const response: any = await axios.post(
+      `${masterService}/${endpoint.cities.getById}`,
+      data
+    );
+    res.status(200).json(response.data);
+  } catch (error: any) {
+    res.status(error.response.status).json(error.response.data);
+  } 
+});
+
 router.post(
   "/city/updateStatus",
   authMiddleware,

@@ -1359,6 +1359,8 @@ router.post(
           activityLogs: response.data.activityLogs,
         },
       });
+      // console.log(masterResponse.data.data,"masterResponse.data.data");
+      
       return res.status(200).json({
         success: true,
         message: "Activity details fetched successfully",
@@ -1528,6 +1530,22 @@ router.post("/addService", authMiddleware, async (req: any, res: any) => {
     res.status(error.response.status).json(error.response.data);
   }
 });
+
+router.post("/sendReminder", authMiddleware, async (req: any, res: any) => {
+  try {
+     const data: any = req.body;
+    data.authUserId = req.authUserId;
+   
+    const response = await axios.post(
+      `${caseServiceUrl}/${endpoint.case.sendReminder}`,
+      data
+    );
+    res.json(response?.data);
+  } catch (error :any) { 
+    console.log("error",error)
+    // res.status(error?.response?.status).json(error?.response?.data);
+  }
+})
 
 router.post(
   "/activities/updateCustodyAspArrivalStatus",
@@ -4782,6 +4800,8 @@ router.get(
       const response: any = await axios.get(
         `${masterService}/${endpointMaster.getAdditionalServiceRequestFormData}`
       );
+      console.log( `${masterService}/${endpointMaster.getAdditionalServiceRequestFormData}`);
+      
       res.status(200).json(response.data);
     } catch (error: any) {
       res.status(error.response.status).json(error.response.data);
